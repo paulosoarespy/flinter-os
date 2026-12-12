@@ -1,6 +1,6 @@
 # FlinterOS · Roadmap
 
-> Atualizado em 10/12/2026
+> Atualizado em 12/12/2026
 > Legenda: ✅ concluída · 🟡 em andamento · ⚪ não iniciada
 
 ## Sobre o projeto
@@ -26,12 +26,12 @@ O FlinterOS é voltado principalmente para universitários, mas também para que
 - [x] Benchmark de 20 apps
 - [x] Público definido: universitários, e também quem quer organizar a rotina
 - [x] Nome definido: FlinterOS
-- [ ] Conclusões do benchmark
-- [ ] Princípios do app, com metas de leveza medidas
-- [ ] Lista do que é essencial e do que fica de fora
+- [x] Conclusões do benchmark
+- [x] Princípios do app, com metas de leveza medidas
+- [x] Lista do que é essencial e do que fica de fora
 - [ ] `01-requisitos.md` aprovado
 
-**Próximo passo:** ler o benchmark e decidir o que entra e o que fica de fora.
+**Próximo passo:** escrever o `01-requisitos.md` com o escopo aprovado.
 
 ## Decisões registradas
 
@@ -40,3 +40,11 @@ O FlinterOS é voltado principalmente para universitários, mas também para que
 | 10/12 | Público: universitários, e também quem quer organizar a rotina |
 | 10/12 | Nome: FlinterOS |
 | 10/12 | Leveza no celular é requisito, não detalhe |
+| 12/12 | MVP: Home única com rotina, aulas, tarefas da faculdade e provas próximas |
+| 12/12 | MVP: Rotina em seções do tipo área ou projeto |
+| 12/12 | MVP: Captura rápida com só o título obrigatório; sem data vai para "A planejar" |
+| 12/12 | MVP: subtarefas com um nível e 3 prioridades |
+| 12/12 | MVP: "Passar para hoje?" nas tarefas de ontem, sem reagendar sozinho |
+| 12/12 | Faculdade (opcional): aulas fixas na Home com presença, faltas restantes com alertas em 70/80/90% e notas pela fórmula de cada professor com o quanto falta para passar |
+| 12/12 | Pós-MVP: data em linguagem natural, IA de captura com prévia e no máximo 2 perguntas, captura pelo WhatsApp |
+| 12/12 | Princípios: abrir em menos de 1 s num Android médio; igual no Android, no iPhone e na web; núcleo grátis sem limite de matérias; teste sem cartão |
